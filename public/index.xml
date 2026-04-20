@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Q&#039;s Research KB</title>
+      <link>https://weihaoqu.github.io/research-kb</link>
+      <description>Last 10 notes on Q&#039;s Research KB</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Adversarial Robustness</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Adversarial-Robustness</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Adversarial-Robustness</guid>
+    <description><![CDATA[ Adversarial Robustness Definition Adversarial robustness is the property that a machine learning model’s predictions are invariant (or approximately invariant) under small, adversarially chosen input perturbations. ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>CEGAR</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/CEGAR</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/CEGAR</guid>
+    <description><![CDATA[ CEGAR Definition Counterexample-Guided Abstraction Refinement (CEGAR) is a verification paradigm that iterates between abstract model checking and abstraction refinement. ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>Catamorphisms</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Catamorphisms</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Catamorphisms</guid>
+    <description><![CDATA[ Catamorphisms Definition A catamorphism is the unique homomorphism from an initial algebra to any other algebra — concretely, it is the fold operation over an algebraic data type. ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>Cell Morphing</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Cell-Morphing</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Cell-Morphing</guid>
+    <description><![CDATA[ Cell Morphing Definition Cell morphing is an abstraction technique that transforms array-manipulating programs into scalar programs by replacing array accesses with scalar variables, guided by the property being verified. ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>Constrained Horn Clauses</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Constrained-Horn-Clauses</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Constrained-Horn-Clauses</guid>
+    <description><![CDATA[ Constrained Horn Clauses Definition Constrained Horn Clauses (CHCs) are a fragment of first-order logic where each clause has at most one positive (head) predicate and a conjunction of negative (body) predicates constrained by a formula from a background theory (e.g., linear arithmetic). ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>Differential Privacy</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Differential-Privacy</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Differential-Privacy</guid>
+    <description><![CDATA[ Differential Privacy Definition A randomized mechanism M : \mathcal{D} \to \mathcal{R} satisfies (\epsilon, \delta)-differential privacy if for all adjacent databases d_1 \sim d_2 (differing in one individual’s data) and all measurable sets S \subseteq \mathcal{R}: \Pr[M(d_1) \in S] \leq e^\epsilon ... ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>Game Semantics for Verification</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Game-Semantics-for-Verification</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Game-Semantics-for-Verification</guid>
+    <description><![CDATA[ Game Semantics for Verification Definition Game semantics models program behavior as a two-player game between Proponent (the program/system) and Opponent (the environment/context). ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>Hyperproperties</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Hyperproperties</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Hyperproperties</guid>
+    <description><![CDATA[ Hyperproperties Definition Hyperproperties are properties defined over sets of traces rather than individual traces. ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>IC3-PDR</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/IC3-PDR</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/IC3-PDR</guid>
+    <description><![CDATA[ IC3-PDR Definition IC3 (Incremental Construction of Inductive Clauses from Counterexamples) / PDR (Property-Directed Reachability) is a SAT/SMT-based model checking algorithm that incrementally constructs an inductive invariant by maintaining a sequence of clause sets (frames) F_0, F_1, \ldots, F_N ... ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item><item>
+    <title>Interpolation in Verification</title>
+    <link>https://weihaoqu.github.io/research-kb/concepts/Interpolation-in-Verification</link>
+    <guid>https://weihaoqu.github.io/research-kb/concepts/Interpolation-in-Verification</guid>
+    <description><![CDATA[ Interpolation in Verification Definition Craig interpolation, applied to verification, is a technique for extracting program invariants from proofs of infeasibility. ]]></description>
+    <pubDate>Mon, 20 Apr 2026 20:01:28 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
